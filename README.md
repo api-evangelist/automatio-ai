@@ -66,11 +66,73 @@
 
 Automatio provides a unified AI agent platform that automates web tasks, builds and deploys applications, and offers multi‑step AI‑driven workflows. Users can interact via chat, canvas, or integrations, leveraging over 150 AI models from 20 providers. Features include a Chrome extension, self‑hosted apps, and tools for email, spreadsheets, and more, with a free credit tier and flexible pricing plans.
 
-**Areas:** Company
+**Areas:** Company · AI · Automation · Platform · Agent
 
 ## Automatio on APIs.io
 
 Everything profiled for Automatio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/automatio-ai/](https://apis.io/providers/automatio-ai/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [Automatio Account API](https://apis.io/apis/automatio-ai/automatio-ai-account-api/) — The Account API from Automatio, for account.
+- [Automatio AI models API](https://apis.io/apis/automatio-ai/automatio-ai-ai-models-api/) — The AI models API from Automatio, for ai models.
+- [Automatio Apify API](https://apis.io/apis/automatio-ai/automatio-ai-apify-api/) — The Apify API from Automatio, for apify.
+- [Automatio Browser batches API](https://apis.io/apis/automatio-ai/automatio-ai-browser-batches-api/) — The Browser batches API from Automatio, for browser batches.
+- [Automatio Crypto API](https://apis.io/apis/automatio-ai/automatio-ai-crypto-api/) — The Crypto API from Automatio, for crypto.
+- [Automatio Email API](https://apis.io/apis/automatio-ai/automatio-ai-email-api/) — The Email API from Automatio, for email.
+- [Automatio Media API](https://apis.io/apis/automatio-ai/automatio-ai-media-api/) — The Media API from Automatio, for media.
+- [Automatio Reddit API](https://apis.io/apis/automatio-ai/automatio-ai-reddit-api/) — The Reddit API from Automatio, for reddit.
+- [Automatio Tasks API](https://apis.io/apis/automatio-ai/automatio-ai-tasks-api/) — The Tasks API from Automatio, for tasks.
+- [Automatio Twitter API](https://apis.io/apis/automatio-ai/automatio-ai-twitter-api/) — The Twitter API from Automatio, for twitter.
+- [Automatio Web API](https://apis.io/apis/automatio-ai/automatio-ai-web-api/) — The Web API from Automatio, for web.
+- [Automatio YouTube API](https://apis.io/apis/automatio-ai/automatio-ai-youtube-api/) — The YouTube API from Automatio, for youtube.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Automatio Agentic Access](https://apis.io/agentic-access/automatio-ai/automatio-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Key](https://apis.io/schemas/automatio-ai/automatio-ai-key/)
+- [StartedCall](https://apis.io/schemas/automatio-ai/automatio-ai-started-call/)
+- [StartedTask](https://apis.io/schemas/automatio-ai/automatio-ai-started-task/)
+- [Task](https://apis.io/schemas/automatio-ai/automatio-ai-task/)
+- [TaskSummary](https://apis.io/schemas/automatio-ai/automatio-ai-task-summary/)
+- [ToolResult](https://apis.io/schemas/automatio-ai/automatio-ai-tool-result/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Automatio Ai Context](https://apis.io/jsonld/automatio-ai/automatio-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Automatio API Rules](https://apis.io/rules/automatio-ai/automatio-ai-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Automatio Authentication](https://apis.io/security/automatio-ai/automatio-ai-authentication/)
+- [Automatio Domain Security](https://apis.io/security/automatio-ai/automatio-ai-domain-security/)
+- [Automatio Vulnerability Disclosure](https://apis.io/security/automatio-ai/automatio-ai-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Automatio Plans Pricing](https://apis.io/plans/automatio-ai/automatio-ai-plans-pricing/)
 
 ## Where to find this API
 
@@ -83,13 +145,67 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://automatio.ai/pricing)
 - [Sign up](https://automatio.ai/register)
 - [Support](https://automatio.ai/discord)
+- [Changelog](https://automatio.ai/changelog)
 - [Blog](https://automatio.ai/blog/)
+- [Security](https://automatio.ai/self-hosted/security)
 - [Terms of service](https://automatio.ai/terms-of-service)
 - [Privacy policy](https://automatio.ai/privacy)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/automatio-ai/](https://apis.io/providers/automatio-ai/).
+**Kin Score 65.0** — strong · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 69.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 62.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 63.7** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 29.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/automatio-ai/](https://apis.io/providers/automatio-ai/).
 
 ## How this profile is made
 
